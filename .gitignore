@@ -1,1 +1,4 @@
-*.o
+build/
+app
+version.h
+.last_commit
